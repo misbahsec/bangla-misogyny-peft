@@ -1,0 +1,20 @@
+{
+  "train": {
+    "Non Misogynistic": 1694,
+    "Stereotype": 1220,
+    "Derogation": 1069,
+    "Sexual Harassment": 928
+  },
+  "val": {
+    "Non Misogynistic": 363,
+    "Stereotype": 262,
+    "Derogation": 229,
+    "Sexual Harassment": 199
+  },
+  "test": {
+    "Non Misogynistic": 363,
+    "Stereotype": 262,
+    "Derogation": 229,
+    "Sexual Harassment": 199
+  }
+}

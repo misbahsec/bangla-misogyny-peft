@@ -1,0 +1,4 @@
+data/
+outputs/
+*.xlsx
+.ipynb_checkpoints/

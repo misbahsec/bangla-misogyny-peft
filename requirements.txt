@@ -1,0 +1,12 @@
+torch
+transformers
+peft
+accelerate
+scikit-learn
+numpy
+pandas
+openpyxl
+matplotlib
+seaborn
+shap
+sentencepiece
