@@ -4,6 +4,8 @@ Code for **Benchmarking PEFT Strategies for Fine-Grained Bangla Misogyny Detecti
 
 Misbah Al Mamun, Akash Datta Roni, Kazi Mohammad Shahed, Adiluzzaman Tuhin, Mohammad Abu Musa, Sabira Jannat
 
+Paper list and related work: [misbahsec.github.io/publications](https://misbahsec.github.io/publications.html)
+
 We compare LoRA with full fine-tuning on 7,017 Bangla comments in four classes: Non-Misogynistic, Stereotype, Derogation and Sexual Harassment.
 
 ## Results
